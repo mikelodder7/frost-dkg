@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-29
+
+### Changed
+
+- Upgraded `bls12_381_plus` and `blstrs_plus` to 0.10, matching `blsful`
+  4.2.0. These releases drop elliptic-curve 0.13 and with it crypto-bigint 0.5
+  (RUSTSEC-2026-0387).
+- BLS12-381 scalar hashing now uses `hash2curve` 0.14 and `sha2` 0.11. The
+  `bls12_381_plus` and `blstrs_plus` features enable those crates instead of
+  `sha2` 0.10, which is no longer a dependency. Hash outputs are unchanged.
+
 ## [0.6.0] - 2026-07-31
 
 ### Added

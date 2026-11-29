@@ -12,7 +12,7 @@ license = "Apache-2.0 OR MIT"
 name = "frost-dkg"
 readme = "README.md"
 repository = "https://github.com/mikelodder7/frost-dkg"
-version = "0.6.0"
+version = "0.7.0"
 
 [features]
 default = [
@@ -24,8 +24,8 @@ default = [
     "p256",
     "p384",
 ]
-bls12_381_plus = ["dep:bls12_381_plus", "dep:sha2_010"]
-blstrs_plus = ["dep:blstrs_plus", "dep:sha2_010"]
+bls12_381_plus = ["dep:bls12_381_plus", "dep:hash2curve", "dep:sha2"]
+blstrs_plus = ["dep:blstrs_plus", "dep:hash2curve", "dep:sha2"]
 curve25519-dalek = ["dep:curve25519-dalek", "dep:sha2"]
 ed448 = ["dep:ed448-goldilocks-plus", "dep:hash2curve", "dep:sha3", "dep:shake"]
 k256 = ["dep:hash2curve", "dep:k256", "dep:sha2"]
@@ -45,15 +45,14 @@ thiserror = "2.0"
 postcard = { version = "1.1", default-features = false, features = ["use-std"] }
 vsss-rs = { version = "6.0.1", default-features = false, features = ["alloc", "curve-serde", "zeroize"] }
 
-bls12_381_plus = { version = "0.9.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
-blstrs_plus = { version = "0.9.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
+bls12_381_plus = { version = "0.10.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
+blstrs_plus = { version = "0.10.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
 curve25519-dalek = { version = "5.0.0", features = ["digest", "ff", "group"], optional = true }
 ed448-goldilocks-plus = { version = "0.18.0", optional = true }
 k256 = { version = "0.14.0", default-features = false, features = ["arithmetic", "hash2curve"], optional = true }
 p256 = { version = "0.14.0", default-features = false, features = ["arithmetic", "hash2curve"], optional = true }
 p384 = { version = "0.14.0", default-features = false, features = ["arithmetic", "hash2curve"], optional = true }
 sha2 = { version = "0.11", optional = true }
-sha2_010 = { version = "0.10", package = "sha2", optional = true }
 sha3 = { version = "0.12", optional = true }
 shake = { version = "0.1", optional = true }
 
