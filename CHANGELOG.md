@@ -14,6 +14,11 @@ All notable changes to this project are documented in this file.
 - BLS12-381 scalar hashing now uses `hash2curve` 0.14 and `sha2` 0.11. The
   `bls12_381_plus` and `blstrs_plus` features enable those crates instead of
   `sha2` 0.10, which is no longer a dependency. Hash outputs are unchanged.
+- Raised the minimum supported Rust version to 1.88, required by `postcard`
+  1.2.
+- Updated dependencies to their latest compatible releases, including
+  `curve25519-dalek` 5.1, `elliptic-curve` 0.14.3, `postcard` 1.2, and
+  `rstest` 0.29 for tests.
 
 ## [0.6.0] - 2026-07-31
 

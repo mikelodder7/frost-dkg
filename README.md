@@ -35,7 +35,7 @@ mechanism, and do not deserialize unauthenticated participant state.
 
 ## Minimum supported Rust version
 
-This crate requires Rust **1.87** or newer.
+This crate requires Rust **1.88** or newer.
 
 The minimum supported Rust version may change in a future minor release.
 
