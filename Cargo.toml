@@ -12,7 +12,7 @@ license = "Apache-2.0 OR MIT"
 name = "frost-dkg"
 readme = "README.md"
 repository = "https://github.com/mikelodder7/frost-dkg"
-version = "0.7.0"
+version = "0.8.0"
 
 [features]
 default = [
@@ -34,7 +34,7 @@ p384 = ["dep:hash2curve", "dep:p384", "dep:sha2"]
 
 [dependencies]
 elliptic-curve = "0.14.1"
-elliptic-curve-tools = { version = "0.3.0", default-features = false, features = ["alloc"] }
+elliptic-curve-tools = { version = "0.4.0", default-features = false, features = ["alloc"] }
 hash2curve = { version = "0.14.0", optional = true }
 hex = "0.4"
 merlin = "3"
@@ -45,8 +45,8 @@ thiserror = "2.0"
 postcard = { version = "1.1", default-features = false, features = ["use-std"] }
 vsss-rs = { version = "6.0.1", default-features = false, features = ["alloc", "curve-serde", "zeroize"] }
 
-bls12_381_plus = { version = "0.10.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
-blstrs_plus = { version = "0.10.0", default-features = false, features = ["alloc", "expose-fields"], optional = true }
+bls12_381_plus = { version = "0.10.1", default-features = false, features = ["alloc", "expose-fields"], optional = true }
+blstrs_plus = { version = "0.10.1", default-features = false, features = ["alloc", "expose-fields"], optional = true }
 curve25519-dalek = { version = "5.0.0", features = ["digest", "ff", "group"], optional = true }
 ed448-goldilocks-plus = { version = "0.18.0", optional = true }
 k256 = { version = "0.14.0", default-features = false, features = ["arithmetic", "hash2curve"], optional = true }

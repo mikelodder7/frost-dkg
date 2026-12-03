@@ -69,13 +69,13 @@ dependencies = [
 
 [[package]]
 name = "bls12_381_plus"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eeda020c6b2db0a07b28ac79084080cb00bc14cb169b0d18f248bb9acb2876f4"
+checksum = "c104be2e1220b2c0598c55282a3b2ee1fd4baaa2484058f358aac31567c97681"
 dependencies = [
  "arrayref",
  "elliptic-curve",
- "elliptic-curve-tools",
+ "elliptic-curve-tools 0.4.0",
  "ff 0.13.1",
  "ff 0.14.0",
  "group 0.13.0",
@@ -91,13 +91,13 @@ dependencies = [
 
 [[package]]
 name = "blstrs_plus"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76dcf96786903f9bba66ad90e72fe04b8463115cc09de932de72d4aab63702f9"
+checksum = "41ac6bd0ba9745cc39591eb588e80d669edcd7e1765b637e230177fcd6f637fb"
 dependencies = [
  "arrayref",
  "elliptic-curve",
- "elliptic-curve-tools",
+ "elliptic-curve-tools 0.4.0",
  "ff 0.13.1",
  "ff 0.14.0",
  "group 0.13.0",
@@ -113,9 +113,9 @@ dependencies = [
 
 [[package]]
 name = "byteorder"
-version = "1.5.0"
+version = "1.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
+checksum = "34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816"
 
 [[package]]
 name = "cfg-if"
@@ -269,9 +269,9 @@ dependencies = [
 
 [[package]]
 name = "ed448-goldilocks-plus"
-version = "0.18.1"
+version = "0.18.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ade2f948c0176fd311668a767449034786d2d0db2c247ca4c99c6471f53370dd"
+checksum = "8cdc60fae487847b793d411760ce70644df3db08e1976dd8ec08e2caa290b5fa"
 dependencies = [
  "crypto-bigint",
  "elliptic-curve",
@@ -317,12 +317,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7a0d5e534f103b079a71ef1d66c6e62c89413f1b62709ca11f744429b4afe5b4"
 dependencies = [
  "elliptic-curve",
+ "heapless",
+ "serde",
+ "serdect",
+]
+
+[[package]]
+name = "elliptic-curve-tools"
+version = "0.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3c49114008024aa67f44c7eda8e215326462df40dbd4a2875b1577e19d69b250"
+dependencies = [
+ "elliptic-curve",
  "ff 0.13.1",
  "group 0.13.0",
  "heapless",
  "rand_core 0.10.1",
  "serde",
  "serdect",
+ "zeroize",
 ]
 
 [[package]]
@@ -382,14 +395,14 @@ checksum = "64cd1e32ddd350061ae6edb1b082d7c54915b5c672c389143b9a63403a109f24"
 
 [[package]]
 name = "frost-dkg"
-version = "0.7.0"
+version = "0.8.0"
 dependencies = [
  "bls12_381_plus",
  "blstrs_plus",
  "curve25519-dalek",
  "ed448-goldilocks-plus",
  "elliptic-curve",
- "elliptic-curve-tools",
+ "elliptic-curve-tools 0.4.0",
  "hash2curve",
  "hex",
  "k256",
@@ -812,18 +825,18 @@ checksum = "ba39f3699c378cd8970968dcbff9c43159ea4cfbd88d43c00b22f2ef10a435d2"
 
 [[package]]
 name = "rstest"
-version = "0.29.0"
+version = "0.29.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1493d41b35c0ca33433425bd25fc76f9595f2d6031727bc54a86317d73974f05"
+checksum = "ddccc32d6bd1be19116efd2c550447d9bfc8f1751afa298ca10b97cf843dbcc7"
 dependencies = [
  "rstest_macros",
 ]
 
 [[package]]
 name = "rstest_macros"
-version = "0.29.0"
+version = "0.29.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05c7b2f315394a42e73034681345115eaa5ee454617c3f7bf802dab2a5c02f6c"
+checksum = "25018259fbc1cbcb0d01b5b3bc2296c1bbe2e20d0e72efe81dde11e860b7e3b4"
 dependencies = [
  "cfg-if",
  "glob",
@@ -914,9 +927,9 @@ dependencies = [
 
 [[package]]
 name = "sha2"
-version = "0.11.2"
+version = "0.11.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b0e5c7d67bc53f435386b2130fdc900488c5703770f6d8a4633060e34288a27"
+checksum = "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
 dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
@@ -1051,7 +1064,7 @@ checksum = "d6bfc736cfd88115aedb95ba84bc2d428fe351e92a56f69fce090af301402d91"
 dependencies = [
  "crypto-bigint",
  "elliptic-curve",
- "elliptic-curve-tools",
+ "elliptic-curve-tools 0.3.0",
  "ff 0.14.0",
  "generic-array",
  "hex",

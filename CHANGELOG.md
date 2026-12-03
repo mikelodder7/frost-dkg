@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-03
+
+### Changed
+
+- Upgraded `elliptic-curve-tools` to 0.4, which wipes the signed scalar digits
+  and point tables used by constant-time `sum_of_products`. The crate is
+  re-exported as `frost_dkg::elliptic_curve_tools`, so this is a breaking
+  change.
+- Updated `bls12_381_plus` and `blstrs_plus` to 0.10.1, which use
+  `elliptic-curve-tools` 0.4.
+
 ## [0.7.0] - 2026-11-29
 
 ### Changed
